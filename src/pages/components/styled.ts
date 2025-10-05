@@ -4,8 +4,9 @@ export const BoxContainer = styled(Box)({
   display: "flex",
   flexDirection: "column",
   padding: "16px",
-  width: "85%",
+  width: "100%",
   marginLeft: "24px",
+  overflowX: "auto"
 });
 
 export const TopTable = styled(Box)({
@@ -17,7 +18,7 @@ export const TopTable = styled(Box)({
 
 export const BoxMain = styled(Box)({
   display: "flex",
-  justifyContent: "space-between",
+  gap: "8px",
   alignItems: "center",
   marginBottom: "16px",
 });
