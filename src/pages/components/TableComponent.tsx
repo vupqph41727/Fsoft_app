@@ -1,9 +1,5 @@
 import { Box, Tab, Tabs, Typography } from "@mui/material";
-import {
-  BoxContainer,
-  BoxHeader,
-  BoxSelect,
-} from "./styled";
+import { BoxContainer, BoxHeader, BoxSelect } from "./styled";
 import { useState } from "react";
 import Facility from "../Facility/facility";
 import FacilityGrouping from "../Facility/facilityGroup";
@@ -19,8 +15,8 @@ const TableComponent = ({ columns, rows }: TableProps) => {
   const handleTabChange = (event: React.SyntheticEvent, newValue: number) => {
     console.log(event);
     setActiveTab(newValue);
-  }
-  
+  };
+
   const navbarMain = [
     { name: "Facility Management" },
     { name: "User Management" },
@@ -50,8 +46,8 @@ const TableComponent = ({ columns, rows }: TableProps) => {
           />
         </div>
       </BoxHeader>
-       {/* Facility Tabs */}
-       <Box sx={{ borderBottom: 1, borderColor: "divider", mb: 2 }}>
+      {/* Facility Tabs */}
+      <Box sx={{ borderBottom: 1, borderColor: "divider", mb: 2 }}>
         <Tabs
           value={activeTab}
           onChange={handleTabChange}
